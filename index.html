@@ -160,9 +160,9 @@ a { color: inherit; }
 }
 
 /* --- The wall: project posters, then a side strip (the "more soon" flyer and
-   a few prints). Every poster and the flyer gets a number, in order. --- */
+   a few prints). Every poster and the flyer has its number in `data-no`: Safari
+   doesn't carry a CSS counter into a size container. --- */
 .wall {
-  counter-reset: slot;
   display: grid;
   grid-template-columns: minmax(0, 1fr);
   gap: clamp(40px, 6vw, 56px) clamp(24px, 3vw, 44px);
@@ -201,7 +201,6 @@ a { color: inherit; }
 
 .poster {
   position: relative;
-  counter-increment: slot;
   container: poster / inline-size;
   transform: rotate(var(--tilt, 0.8deg));
 }
@@ -409,13 +408,13 @@ a { color: inherit; }
 }
 
 .slot::before {
-  content: 'No.\00a0' counter(slot, decimal-leading-zero) '\00a0\00a0·\00a0\00a0';
+  content: 'No.\00a0' attr(data-no) '\00a0\00a0·\00a0\00a0';
   color: var(--stamp);
 }
 
 /* A narrow print: number above status, clear of the starburst. */
 @container (max-width: 310px) {
-  .slot::before { content: 'No.\00a0' counter(slot, decimal-leading-zero); display: block; }
+  .slot::before { content: 'No.\00a0' attr(data-no); display: block; }
   .tagline { gap: 0.45em; --ls: 0.1em; }
 }
 
@@ -711,7 +710,6 @@ a { color: inherit; }
 
 .soon {
   position: relative;
-  counter-increment: slot;
   width: 100%;
   max-width: 360px;
   transform: rotate(1.6deg);
@@ -731,7 +729,7 @@ a { color: inherit; }
 }
 
 .flyer .kicker::before {
-  content: 'No.\00a0' counter(slot, decimal-leading-zero) '\00a0\00a0·\00a0\00a0';
+  content: 'No.\00a0' attr(data-no) '\00a0\00a0·\00a0\00a0';
   color: var(--stamp);
 }
 
@@ -1091,7 +1089,7 @@ a { color: inherit; }
               <h2 class="wordmark" id="curbside-title"><span class="vh">Curbside</span><span class="wm" data-text="Curbside" aria-hidden="true">Curbside</span><span class="wm-drip" aria-hidden="true"></span></h2>
               <p class="tagline">Steal<span class="vh">, </span><i aria-hidden="true"></i>drift<span class="vh">, </span><i aria-hidden="true"></i>cause chaos</p>
             </div>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="01">Now playing</p>
             <p class="burst">Free</p>
           </div>
           <div class="info">
@@ -1129,7 +1127,7 @@ a { color: inherit; }
               <source type="image/webp" srcset="/img/signoff-480.webp 480w, /img/signoff-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
               <img src="/img/signoff-760.jpg" srcset="/img/signoff-480.jpg 480w, /img/signoff-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Sign-Off: in a dark news studio, a night security guard shines his flashlight across the floor where the anchor lies beaten, the station's globe glowing behind them." loading="lazy">
             </picture>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="02">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="signoff-title">Sign-Off</h2>
@@ -1147,7 +1145,7 @@ a { color: inherit; }
               <source type="image/webp" srcset="/img/exogenesis-480.webp 480w, /img/exogenesis-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
               <img src="/img/exogenesis-760.jpg" srcset="/img/exogenesis-480.jpg 480w, /img/exogenesis-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Exo Genesis: a young colony on a rust-red alien plain, a landed probe ringed by solar arrays, turrets, a greenhouse and a landing pad, with gunships flying out over purple alien forest." loading="lazy">
             </picture>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="03">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="exogenesis-title">Exo Genesis</h2>
@@ -1165,7 +1163,7 @@ a { color: inherit; }
               <source type="image/webp" srcset="/img/tether-frame-480.webp 480w, /img/tether-frame-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
               <img src="/img/tether-frame-760.jpg" srcset="/img/tether-frame-480.jpg 480w, /img/tether-frame-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Tether: a tall battle-worn combat robot with yellow shoulder plates holds a rifle, in front of an ore refinery and a huge ringed orange planet." loading="lazy">
             </picture>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="04">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="tether-title">Tether</h2>
@@ -1183,7 +1181,7 @@ a { color: inherit; }
               <source type="image/webp" srcset="/img/storm-rescue-480.webp 480w, /img/storm-rescue-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
               <img src="/img/storm-rescue-760.jpg" srcset="/img/storm-rescue-480.jpg 480w, /img/storm-rescue-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Storm Rescue: an orange lifeboat with its lights on climbs a dark wave in driving rain, heading for a lighthouse on a rock." loading="lazy">
             </picture>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="05">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="storm-rescue-title">Storm Rescue</h2>
@@ -1197,8 +1195,8 @@ a { color: inherit; }
       <!-- Template for the next project. Paste a copy above this comment,
            replace NAME (a short id) and REPO (the repo name, served at /REPO/)
            in it, and add /img/NAME-480 and -760 as .webp and .jpg (16:9). Leave
-           this template commented out for the one after. It numbers itself, and
-           a poster alone on the last row widens to fill it.
+           this template commented out for the one after. Put its number in place of NN,
+           and the next one on the "More soon" flyer (`data-no`). A poster alone on the last row widens to fill it.
       <li class="poster">
         <article class="sheet" aria-labelledby="NAME-title">
           <div class="art">
@@ -1206,7 +1204,7 @@ a { color: inherit; }
               <source type="image/webp" srcset="/img/NAME-480.webp 480w, /img/NAME-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
               <img src="/img/NAME-760.jpg" srcset="/img/NAME-480.jpg 480w, /img/NAME-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="DESCRIBE THE SCREENSHOT" loading="lazy">
             </picture>
-            <p class="slot">Now playing</p>
+            <p class="slot" data-no="NN">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="NAME-title">Name</h2>
@@ -1222,7 +1220,7 @@ a { color: inherit; }
     <div class="side">
       <section class="soon" aria-labelledby="soon-title">
         <div class="flyer">
-          <p class="kicker">Coming up</p>
+          <p class="kicker" data-no="06">Coming up</p>
           <h2 id="soon-title">More soon</h2>
           <p>New games and experiments get pasted up here when they’re ready.</p>
         </div>

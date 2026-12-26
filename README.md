@@ -31,8 +31,9 @@ Plain static files, no build step:
 1. In `index.html`, copy the commented template card at the end of
    `<ul class="posters">` and paste it above the comment, without the comment
    markers. Fill in the copy and leave the template commented out for next
-   time. It numbers itself (No. 02, No. 03, …), the "More soon" flyer moves
-   along, and a poster left alone on the last row widens to fill it.
+   time. Give it the next number in `data-no`, and the "More soon" flyer the one
+   after (Safari can't count them by itself here). A poster left alone on
+   the last row widens to fill it.
 2. Replace `NAME` with a short id (it also makes the heading's `id`
    unique) and `REPO` with the repo name, so PLAY goes to `/REPO/` in the
    same tab. Put the project's name in PLAY's hidden text, so screen readers
