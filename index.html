@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>deeek.org</title>
-<meta name="description" content="Games and experiments that run in your browser. Now playing: Curbside, top-down open-world driving and chaos, Sign-Off, one-on-one fights inside a haunted 1987 TV channel, Exo Genesis, a colony on an alien world, and Tether, a fast arena shooter. Free, no download, no sign-up.">
+<meta name="description" content="Games and experiments that run in your browser. Now playing: Curbside, open-world driving and chaos, Sign-Off, one-on-one fights inside a haunted 1987 TV channel, Exo Genesis, a colony on an alien world, Tether, a fast arena shooter, and Storm Rescue, a lifeboat in a rising storm. Free, no download, no sign-up.">
 <link rel="canonical" href="https://deeek.org/">
 <meta name="theme-color" content="#111214">
 <meta name="color-scheme" content="dark">
@@ -15,11 +15,11 @@
 <meta property="og:url" content="https://deeek.org/">
 <meta property="og:site_name" content="deeek.org">
 <meta property="og:title" content="deeek.org">
-<meta property="og:description" content="Games and experiments that run in your browser. Now playing: Curbside, top-down open-world driving and chaos.">
+<meta property="og:description" content="Games and experiments that run in your browser. Now playing: Curbside, open-world driving and chaos.">
 <meta property="og:image" content="https://deeek.org/og.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="The deeek.org stencil tag beside a Curbside poster: police cars chase a pink car across a neon-lit junction at night.">
+<meta property="og:image:alt" content="The deeek.org stencil tag beside a Curbside poster: a blue car drives down a neon-lit street at night.">
 <meta name="twitter:card" content="summary_large_image">
 <!-- Same origin as /curbside/ and every other project: no service worker,
      no manifest, no storage on this page. See README.md. -->
@@ -1084,8 +1084,8 @@ a { color: inherit; }
         <article class="sheet" aria-labelledby="curbside-title">
           <div class="art">
             <picture>
-              <source type="image/webp" srcset="/img/curbside-chase-480.webp 480w, /img/curbside-chase-760.webp 760w, /img/curbside-chase-872.webp 872w" sizes="(min-width: 2500px) and (min-height: 1400px) 800px, (min-width: 2200px) and (min-height: 1240px) 690px, (min-width: 1500px) 600px, (min-width: 1100px) 37vw, (min-width: 700px) 50vw, calc(100vw - 56px)">
-              <img src="/img/curbside-chase-760.jpg" srcset="/img/curbside-chase-480.jpg 480w, /img/curbside-chase-760.jpg 760w, /img/curbside-chase-872.jpg 872w" sizes="(min-width: 2500px) and (min-height: 1400px) 800px, (min-width: 2200px) and (min-height: 1240px) 690px, (min-width: 1500px) 600px, (min-width: 1100px) 37vw, (min-width: 700px) 50vw, calc(100vw - 56px)" width="872" height="490" alt="Curbside at night: a SWAT van and three police cars close in on the player's pink car at a neon-lit junction, sirens glowing." fetchpriority="high">
+              <source type="image/webp" srcset="/img/curbside-street-480.webp 480w, /img/curbside-street-760.webp 760w, /img/curbside-street-872.webp 872w" sizes="(min-width: 2500px) and (min-height: 1400px) 800px, (min-width: 2200px) and (min-height: 1240px) 690px, (min-width: 1500px) 600px, (min-width: 1100px) 37vw, (min-width: 700px) 50vw, calc(100vw - 56px)">
+              <img src="/img/curbside-street-760.jpg" srcset="/img/curbside-street-480.jpg 480w, /img/curbside-street-760.jpg 760w, /img/curbside-street-872.jpg 872w" sizes="(min-width: 2500px) and (min-height: 1400px) 800px, (min-width: 2200px) and (min-height: 1240px) 690px, (min-width: 1500px) 600px, (min-width: 1100px) 37vw, (min-width: 700px) 50vw, calc(100vw - 56px)" width="872" height="490" alt="Curbside at night: the player's blue car drives down a wide street past lit shopfronts, purple trees and people on the pavement." fetchpriority="high">
             </picture>
             <div class="art-title">
               <h2 class="wordmark" id="curbside-title"><span class="vh">Curbside</span><span class="wm" data-text="Curbside" aria-hidden="true">Curbside</span><span class="wm-drip" aria-hidden="true"></span></h2>
@@ -1095,10 +1095,10 @@ a { color: inherit; }
             <p class="burst">Free</p>
           </div>
           <div class="info">
-            <p class="pitch">Top-down open-world driving and chaos, right in your browser.</p>
+            <p class="pitch">Open-world driving and chaos, right in your browser.</p>
             <p class="actions">
-              <a class="btn-play" href="/curbside/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg><span>Play</span><span class="vh"> Curbside</span></a>
-              <a class="src" href="https://github.com/pydron-bot/curbside"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>Source<span class="vh"> code for Curbside</span></a>
+              <a class="btn-play" href="/fresnel-engine/curbside/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg><span>Play</span><span class="vh"> Curbside</span></a>
+              <a class="src" href="https://github.com/pydron-bot/fresnel-engine"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.38v-1.33c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.72 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.65-.89-3.65-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.28.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 8 0z"/></svg>Source<span class="vh"> code for Curbside</span></a>
             </p>
             <ul class="plays" aria-label="Plays on">
               <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="6.5" width="19" height="11" rx="2.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M18.5 10v4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Phone, landscape</li>
@@ -1111,7 +1111,7 @@ a { color: inherit; }
             <li><b><svg viewBox="0 0 118 21" aria-hidden="true" focusable="false"><g fill="currentColor"><path d="M11 1l2.53 6.52 6.98.39-5.42 4.42 1.79 6.76L11 15.3l-5.88 3.79 1.79-6.76-5.42-4.42 6.98-.39z"/><path transform="translate(24)" d="M11 1l2.53 6.52 6.98.39-5.42 4.42 1.79 6.76L11 15.3l-5.88 3.79 1.79-6.76-5.42-4.42 6.98-.39z"/><path transform="translate(48)" d="M11 1l2.53 6.52 6.98.39-5.42 4.42 1.79 6.76L11 15.3l-5.88 3.79 1.79-6.76-5.42-4.42 6.98-.39z"/><path transform="translate(72)" d="M11 1l2.53 6.52 6.98.39-5.42 4.42 1.79 6.76L11 15.3l-5.88 3.79 1.79-6.76-5.42-4.42 6.98-.39z"/><path transform="translate(96)" d="M11 1l2.53 6.52 6.98.39-5.42 4.42 1.79 6.76L11 15.3l-5.88 3.79 1.79-6.76-5.42-4.42 6.98-.39z"/></g></svg><span class="vh">Up to five wanted stars.</span></b><span>Police chases: roadblocks, SWAT, a&nbsp;helicopter</span></li>
             <li><b aria-hidden="true">2:00</b><span><span class="vh">Two-minute </span>Chaos Runs, scored in medals</span></li>
             <li><b>Any car</b><span>Steal it. Scooters and police bikes too</span></li>
-            <li><b>12 min</b><span>Day and night, plus synthesised radio</span></li>
+            <li><b>6 towns</b><span>City, port, beach and snow, joined by road</span></li>
           </ul>
         </article>
         <span class="tape tape--tl" aria-hidden="true"></span>
@@ -1162,15 +1162,33 @@ a { color: inherit; }
         <article class="sheet" aria-labelledby="tether-title">
           <div class="art">
             <picture>
-              <source type="image/webp" srcset="/img/tether-480.webp 480w, /img/tether-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
-              <img src="/img/tether-760.jpg" srcset="/img/tether-480.jpg 480w, /img/tether-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Tether: a first-person view down a rocket launcher in a floodlit refinery yard at night, as two red-and-white combat robots fight beside a glowing blue shield and a blast goes off between them." loading="lazy">
+              <source type="image/webp" srcset="/img/tether-frame-480.webp 480w, /img/tether-frame-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
+              <img src="/img/tether-frame-760.jpg" srcset="/img/tether-frame-480.jpg 480w, /img/tether-frame-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Tether: a tall battle-worn combat robot with yellow shoulder plates holds a rifle, in front of an ore refinery and a huge ringed orange planet." loading="lazy">
             </picture>
             <p class="slot">Now playing</p>
           </div>
           <div class="info">
             <h2 class="title" id="tether-title">Tether</h2>
-            <p class="blurb">A fast 8v8 arena shooter against bots. Dodge, slide, storm bases, ride hover bikes.</p>
-            <p class="actions"><a class="btn-play btn-play--sm" href="/tethered/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg><span>Play</span><span class="vh"> Tether</span></a></p>
+            <p class="blurb">A fast 8v8 arena shooter against bots. Pilot a combat frame, storm bases, ride hover bikes.</p>
+            <p class="actions"><a class="btn-play btn-play--sm" href="/fresnel-engine/tethered/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg><span>Play</span><span class="vh"> Tether</span></a></p>
+          </div>
+        </article>
+        <span class="tape tape--top" aria-hidden="true"></span>
+      </li>
+
+      <li class="poster">
+        <article class="sheet" aria-labelledby="storm-rescue-title">
+          <div class="art">
+            <picture>
+              <source type="image/webp" srcset="/img/storm-rescue-480.webp 480w, /img/storm-rescue-760.webp 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)">
+              <img src="/img/storm-rescue-760.jpg" srcset="/img/storm-rescue-480.jpg 480w, /img/storm-rescue-760.jpg 760w" sizes="(min-width: 1500px) 560px, (min-width: 1100px) 34vw, (min-width: 700px) 46vw, calc(100vw - 56px)" width="760" height="428" alt="Storm Rescue: an orange lifeboat with its lights on climbs a dark wave in driving rain, heading for a lighthouse on a rock." loading="lazy">
+            </picture>
+            <p class="slot">Now playing</p>
+          </div>
+          <div class="info">
+            <h2 class="title" id="storm-rescue-title">Storm Rescue</h2>
+            <p class="blurb">Take the lifeboat out into a rising storm and bring everyone home. Five to ten minutes, two endings.</p>
+            <p class="actions"><a class="btn-play btn-play--sm" href="/fresnel-engine/storm-rescue/"><svg viewBox="0 0 10 12" aria-hidden="true"><path d="M0 0l10 6-10 6z" fill="currentColor"/></svg><span>Play</span><span class="vh"> Storm Rescue</span></a></p>
           </div>
         </article>
         <span class="tape tape--top" aria-hidden="true"></span>
@@ -1218,18 +1236,18 @@ a { color: inherit; }
         <figure class="print">
           <span class="tape tape--top" aria-hidden="true"></span>
           <picture>
-            <source type="image/webp" srcset="/img/curbside-drive-400.webp 400w, /img/curbside-drive-640.webp 640w, /img/curbside-drive-800.webp 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw">
-            <img src="/img/curbside-drive-400.jpg" srcset="/img/curbside-drive-400.jpg 400w, /img/curbside-drive-640.jpg 640w, /img/curbside-drive-800.jpg 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw" width="640" height="360" alt="Curbside at dusk: driving a van at 71 km/h down a neon-lit street, with the radar, score and police scanner on screen." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="/img/curbside-city-400.webp 400w, /img/curbside-city-640.webp 640w, /img/curbside-city-800.webp 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw">
+            <img src="/img/curbside-city-400.jpg" srcset="/img/curbside-city-400.jpg 400w, /img/curbside-city-640.jpg 640w, /img/curbside-city-800.jpg 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw" width="640" height="360" alt="Curbside at sunset: a low sun over a street of hotels and cafés with neon signs." loading="lazy" decoding="async">
           </picture>
-          <figcaption>Dusk, 71 km/h</figcaption>
+          <figcaption>The City, sunset</figcaption>
         </figure>
         <figure class="print">
           <span class="tape tape--top" aria-hidden="true"></span>
           <picture>
-            <source type="image/webp" srcset="/img/curbside-heliport-400.webp 400w, /img/curbside-heliport-640.webp 640w, /img/curbside-heliport-800.webp 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw">
-            <img src="/img/curbside-heliport-400.jpg" srcset="/img/curbside-heliport-400.jpg 400w, /img/curbside-heliport-640.jpg 640w, /img/curbside-heliport-800.jpg 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw" width="640" height="360" alt="Curbside by day: a blue car on a sunlit street between a rooftop heliport and a rainbow-painted roof." loading="lazy" decoding="async">
+            <source type="image/webp" srcset="/img/curbside-palmera-400.webp 400w, /img/curbside-palmera-640.webp 640w, /img/curbside-palmera-800.webp 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw">
+            <img src="/img/curbside-palmera-400.jpg" srcset="/img/curbside-palmera-400.jpg 400w, /img/curbside-palmera-640.jpg 640w, /img/curbside-palmera-800.jpg 800w" sizes="(min-width: 2500px) and (min-height: 1400px) 400px, (min-width: 2200px) and (min-height: 1240px) 345px, (min-width: 1100px) 300px, (min-width: 700px) 24vw, 45vw" width="640" height="360" alt="Curbside at sunset on Palmera beach: parasols on the sand, a pier with a big wheel, boats on the sea." loading="lazy" decoding="async">
           </picture>
-          <figcaption>Day, the heliport</figcaption>
+          <figcaption>Palmera, the pier</figcaption>
         </figure>
       </div>
     </div>

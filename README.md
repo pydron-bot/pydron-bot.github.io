@@ -7,7 +7,11 @@ for `@` → 185.199.108–111.153, CNAME `www` → `pydron-bot.github.io`).
 Every other repo on this account with Pages turned on appears under this
 domain at `deeek.org/<repo>/`, e.g. **Curbside** at
 https://deeek.org/curbside/ (`pydron-bot/curbside`, deployed by its own
-GitHub Actions workflow). Don't set a custom domain on those repos; they
+GitHub Actions workflow). Curbside, Tether and Storm Rescue on the wall
+are the versions built on Fresnel Engine (`pydron-bot/fresnel-engine`), at
+`/fresnel-engine/curbside/`, `/fresnel-engine/tethered/` and
+`/fresnel-engine/storm-rescue/`; the earlier Curbside and Tether stay at
+`/curbside/` and `/tethered/`. Don't set a custom domain on those repos; they
 inherit this one.
 
 ## What's here
